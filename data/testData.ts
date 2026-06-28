@@ -1,3 +1,4 @@
 export const productData = {
-  searchTerm: 'iPhone 15',
+  searchTerm: process.env.SEARCH_TERM || 'iPhone 15',
+  searchTerms: ['iPhone 15', 'wireless earbuds', 'laptop'],
 };

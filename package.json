@@ -1,17 +1,22 @@
 {
   "name": "amazon-playwright-framework",
   "version": "1.0.0",
-  "description": "A beginner-friendly Playwright automation framework for Amazon search and simple API validation.",
+  "description": "A polished Playwright + TypeScript automation framework for UI and API testing, built with the Page Object Model.",
   "scripts": {
     "test": "npx playwright test",
     "test:headed": "npx playwright test --headed",
     "test:debug": "npx playwright test --debug",
+    "test:smoke": "npx playwright test tests/smoke.spec.ts",
+    "test:api": "npx playwright test tests/apiTest.spec.ts",
     "show-report": "npx playwright show-report",
-    "install:playwright": "npx playwright install"
+    "install:playwright": "npx playwright install",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.9.1",
+    "markdown-it": "^14.2.0",
+    "pdfkit": "^0.19.0",
     "typescript": "^6.0.3"
   },
   "dependencies": {
