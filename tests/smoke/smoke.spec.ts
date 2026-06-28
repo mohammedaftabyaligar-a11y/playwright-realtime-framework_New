@@ -1,5 +1,5 @@
-import { test, expect } from '../fixtures/baseFixture';
-import { productData } from '../data/testData';
+import { test, expect } from '../../fixtures/baseFixture';
+import { productData } from '../../data/testData';
 
 test('smoke: landing page loads and search is available', async ({ homePage, page }) => {
   await homePage.navigate();

@@ -6,8 +6,8 @@
     "test": "npx playwright test",
     "test:headed": "npx playwright test --headed",
     "test:debug": "npx playwright test --debug",
-    "test:smoke": "npx playwright test tests/smoke.spec.ts",
-    "test:api": "npx playwright test tests/apiTest.spec.ts",
+    "test:smoke": "npx playwright test tests/smoke",
+    "test:api": "npx playwright test tests/api",
     "show-report": "npx playwright show-report",
     "install:playwright": "npx playwright install",
     "typecheck": "tsc --noEmit"
